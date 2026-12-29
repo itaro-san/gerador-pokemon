@@ -1,0 +1,102 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+
+    min-height: 100vh;
+}
+#pokemon-container h2 {
+    color: #2468a2;
+    font-size: 26px;
+    text-transform: capitalize;
+    margin-bottom: 10px;
+}
+#pokemon-container {
+    width: 320px;
+    margin: 30px auto;
+    padding: 25px;
+
+    background: rgba(255, 255, 255, 0.95);
+    color: #17243c;
+
+    border: 3px solid white;
+    border-radius: 20px;
+
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.4);
+
+    backdrop-filter: blur(8px);
+}
+
+#pokemon-container p {
+    color: #26364a;
+    font-size: 16px;
+    font-weight: bold;
+    text-shadow: none;
+}
+button {
+    background: linear-gradient(135deg, #ff4545, #c90000);
+    color: white;
+
+    padding: 12px 25px;
+    font-size: 16px;
+    font-weight: bold;
+
+    border: none;
+    border-radius: 10px;
+
+    cursor: pointer;
+
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+button:hover {
+    transform: scale(1.05);
+    box-shadow: 0 5px 12px rgba(0, 0, 0, 0.3);
+}
+header {
+    margin-top: 30px;
+    margin-bottom: 30px;
+}
+
+.cabecalho {
+    margin: 30px auto;
+    text-align: center;
+}
+
+.cabecalho h1 {
+    font-size: 55px;
+    font-weight: 900;
+    color: #ffcb05;
+    letter-spacing: 3px;
+
+    -webkit-text-stroke: 2px #2468a2;
+
+    text-shadow:
+        4px 4px 0 #1b3c70,
+        6px 6px 0 rgba(0, 0, 0, 0.3);
+}
+
+.cabecalho p {
+    color: white;
+    font-size: 15px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    text-shadow: 2px 2px 4px black;
+}
+#pokemon-container img {
+    width: 260px;
+    height: 260px;
+    object-fit: contain;
+
+    filter: drop-shadow(0 5px 5px rgba(0, 0, 0, 0.25));
+
+    transition: transform 0.3s ease;
+}
+
+#pokemon-container img:hover {
+    transform: scale(1.2);
+}
